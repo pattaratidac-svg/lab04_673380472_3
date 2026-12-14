@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <meta name="description" content="My Personal Profile Website" />
+        <meta name="author" content="Pattaratida" />
+        <title>My Profile - Pattaratida</title>
+        <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+        <!-- Font Awesome icons (free version)-->
+        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
+        <!-- Google fonts-->
+        <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet" type="text/css" />
+        <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+        <!-- Core theme CSS (includes Bootstrap)-->
+        <link href="css/styles.css" rel="stylesheet" />
+    </head>
+    <body id="page-top">
+        <!-- Navigation (แถบเมนูด้านซ้ายตามสไตล์ Resume Template)-->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+            <a class="navbar-brand js-scroll-trigger" href="#page-top">
+                <span class="d-block d-lg-none">Pattaratida</span>
+                <span class="d-none d-lg-block">
+                    <!-- อย่าลืมนำรูป cat.jpg ไปวางไว้ในโฟลเดอร์ assets/img/ -->
+                    <img class="img-fluid img-profile rounded-circle mx-auto mb-2" src="assets/img/cat.jpg" alt="My Profile Picture" />
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="navbarResponsive">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#data">My Data</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#pets">Pets</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#food">Favorite Food</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#hobbies">My Hobbies</a></li>
+                    <li class="nav-item"><a class="nav-link js-scroll-trigger" href="#map">My Map</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Page Content-->
+        <div class="container-fluid p-0">
+            <!-- 1. About Me-->
+            <section class="resume-section" id="about">
+                <div class="resume-section-content">
+                    <h1 class="mb-0">
+                        Pattaratida
+                        <span class="text-primary">Profile</span>
+                    </h1>
+                    <div class="subheading mb-4">
+                        Welcome to My Personal Website · College of Computing, KKU ·
+                        <a href="https://www.w3schools.com/" target="_blank">Visit W3Schools</a>
+                    </div>
+                    <p class="lead mb-4">
+                        Hello! My name is Pattaratida. Welcome to my personal website! I enjoy learning new things and exploring technology. This is my personal website created using HTML, CSS, and Bootstrap.
+                    </p>
+                    
+                    <!-- ปุ่มเปลี่ยนสีพื้นหลังเดิม -->
+                    <div class="mb-4">
+                        <span class="fw-bold me-2">เปลี่ยนสีพื้นหลัง:</span>
+                        <button class="btn btn-info btn-sm me-1" onclick="changeBg('lightblue')">สีฟ้า</button>
+                        <button class="btn btn-warning btn-sm me-1" onclick="changeBg('lightyellow')">สีเหลือง</button>
+                        <button class="btn btn-outline-secondary btn-sm" onclick="changeBg('white')">สีขาว</button>
+                    </div>
+
+                    <div class="social-icons">
+                        <a class="social-icon" href="#!"><i class="fab fa-github"></i></a>
+                        <a class="social-icon" href="#!"><i class="fab fa-facebook-f"></i></a>
+                        <a class="social-icon" href="#!"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- 2. My Student Information-->
+            <section class="resume-section" id="data">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">My Student Information</h2>
+                    <div class="table-responsive">
+                        <table class="table table-bordered table-striped">
+                            <thead class="table-dark">
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>GPA</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>1</td>
+                                    <td>Pattaratida</td>
+                                    <td>3.00</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- 3. Pets-->
+            <section class="resume-section" id="pets">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">My Favorite Pets 🐾</h2>
+                    <ul class="list-group mb-4" id="petList" style="max-width: 400px;">
+                        <li class="list-group-item">Dog 🐶</li>
+                        <li class="list-group-item">Cat 🐱</li>
+                    </ul>
+
+                    <div class="input-group" style="max-width: 400px;">
+                        <input type="text" class="form-control" id="petInput" placeholder="พิมพ์ชื่อสัตว์เลี้ยง...">
+                        <button class="btn btn-primary text-white" onclick="addPet()">เพิ่มสัตว์เลี้ยง</button>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- 4. Favorite Food-->
+            <section class="resume-section" id="food">
+                <div class="resume-section-content">
+                    <h2 class="mb-5">My Favorite Food 🍜</h2>
+                    <ol class="list-group list-group-numbered" style="max-width: 400px;">
+                        <li class="list-group-item">Noodle</li>
+                        <li class="list-group-item">Kapraw</li>
+                        <li class="list-group-item">Mama</li>
+                    </ol>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- 5. My Hobbies-->
+            <section class="resume-section" id="hobbies">
+                <div class="resume-section-content">
+                    <h2 class="mb-3">My Hobbies 🎨</h2>
+                    <p class="mb-4">งานอดิเรกที่ฉันชอบทำในเวลาว่าง</p>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body">
+                                    <h3 class="h4 card-title">🎧 Listening to Music</h3>
+                                    <p class="card-text">ฟังเพลงเพื่อผ่อนคลายและสร้างความสุข</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body">
+                                    <h3 class="h4 card-title">🎬 Watching Movies</h3>
+                                    <p class="card-text">ดูหนังเพื่อความสนุกและความบันเทิง</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body">
+                                    <h3 class="h4 card-title">📸 Taking Photos</h3>
+                                    <p class="card-text">ถ่ายภาพเพื่อเก็บความทรงจำและช่วงเวลาดี ๆ</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="card h-100 shadow-sm">
+                                <div class="card-body">
+                                    <h3 class="h4 card-title">✈️ Traveling</h3>
+                                    <p class="card-text">ท่องเที่ยวและเรียนรู้สถานที่ใหม่ ๆ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <hr class="m-0" />
+
+            <!-- 6. My Map-->
+            <section class="resume-section" id="map">
+                <div class="resume-section-content">
+                    <h2 class="mb-3">My Location 🗺️</h2>
+                    <p>Explore the location on the map below.</p>
+
+                    <button class="btn btn-secondary mb-3" onclick="toggleMap()">ซ่อน / แสดงแผนที่</button>
+                    
+                    <div class="ratio ratio-16x9 border">
+                        <iframe id="myMap"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3825.996084700555!2d102.82290547589716!3d16.475735928425117!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31228b8217d082cb%3A0xb58fd61bc8e85e11!2sCollege%20of%20Computing%20Khon%20Kaen%20University!5e0!3m2!1sen!2sth!4v1794812298983!5m2!1sen!2sth"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="strict-origin-when-cross-origin">
+                        </iframe>
+                    </div>
+
+                    <footer class="mt-5 text-muted">
+                        <p>© 2026 My Profile Website | Created by Pattaratida</p>
+                    </footer>
+                </div>
+            </section>
+        </div>
+
+        <!-- Bootstrap core JS-->
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Core theme JS-->
+        <script src="js/scripts.js"></script>
+
+        <!-- Custom JavaScript เดิมของคุณ -->
+        <script>
+            function changeBg(color) {
+                document.body.style.backgroundColor = color;
+            }
+
+            function addPet() {
+                let input = document.getElementById("petInput");
+                if (input.value !== "") {
+                    let li = document.createElement("li");
+                    li.className = "list-group-item"; // เพิ่มคลาส Bootstrap ให้สวยงามเข้าชุดกัน
+                    li.textContent = input.value;
+                    document.getElementById("petList").appendChild(li);
+                    input.value = "";
+                }
+            }
+
+            function toggleMap() {
+                let map = document.getElementById("myMap");
+                if (map.style.display === "none") {
+                    map.style.display = "block";
+                } else {
+                    map.style.display = "none";
+                }
+            }
+        </script>
+    </body>
+</html>
